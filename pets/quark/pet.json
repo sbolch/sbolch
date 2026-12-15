@@ -3,8 +3,8 @@
   "name": "Quark",
   "description": "An alien developer duck inspired by coding, Linux tinkering, anime, sci-fi, tactical games, and fiery chili.",
   "is_custom": true,
-  "revision": "Glossy violet-black almond alien eyes with cyan highlights",
-  "atlas_sha256": "eeac9d7e0d6cc3f8928166fe5ab0c137f93df5e08f404eda01037e47f9879113",
+  "revision": "Painted Quark rebuild with dark violet eyes and expressive native v2 animations",
+  "atlas_sha256": "acd9b281237d161f6006eb8720cd3b691e79f7ddf83f6a9ac630773a78bce374",
   "sprite_version": 2,
   "dimensions": [
     1536,
